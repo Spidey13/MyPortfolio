@@ -165,7 +165,7 @@ I'm particularly strong in building production-ready AI systems that bridge rese
 🔗 **LinkedIn:** https://linkedin.com/in/more-prathamesh
 📱 **GitHub:** https://github.com/Spidey13
 📚 **Publications:** https://scholar.google.com/citations?user=hzA9FxwAAAAJ&hl=en
-📄 **Resume:** https://tinyurl.com/434tnjd9
+📄 **Resume:** https://prathamesh-more.com/Prathamesh_More_Resume.pdf
 
 🌍 **Location:** Currently seeking full-time opportunities
 

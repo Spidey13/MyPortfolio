@@ -42,7 +42,7 @@ export const PROFILE: Profile = {
     { type: "github", url: "https://github.com/Spidey13" },
     { type: "linkedin", url: "https://linkedin.com/in/more-prathamesh" },
     { type: "publications", url: "https://scholar.google.com/citations?user=hzA9FxwAAAAJ&hl=en" },
-    { type: "resume", url: "https://tinyurl.com/434tnjd9" }
+    { type: "resume", url: "https://prathamesh-more.com/Prathamesh_More_Resume.pdf" }
   ]
 };
 

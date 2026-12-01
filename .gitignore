@@ -134,3 +134,4 @@ dev-debug.log
 # tasks/ 
 
 .vercel
+!frontend/public/Prathamesh_More_Resume.pdf
